@@ -1,1 +1,1 @@
-Join the [ArcanePlugins Discord Server](https://discord.io/arcaneplugins) if you would like support.
+Join the [ArcanePlugins Discord Server](https://discord.io/arcaneplugins) if you want to kindly ask for support or chat with me or other server owners. :)
