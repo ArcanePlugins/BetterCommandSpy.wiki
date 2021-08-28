@@ -7,6 +7,8 @@
 * [Compatibility](https://github.com/lokka30/BetterCommandSpy/wiki/Compatibility)
 * [Installation](https://github.com/lokka30/BetterCommandSpy/wiki/Installation)
 * [Frequently Asked Questions (FAQ)](https://github.com/lokka30/BetterCommandSpy/wiki/Frequently-Asked-Questions)
+* [Commands](https://github.com/lokka30/BetterCommandSpy/wiki/Commands)
+* [Permissions](https://github.com/lokka30/BetterCommandSpy/wiki/Permissions)
 * [Config Translations](https://github.com/lokka30/BetterCommandSpy/wiki/Translations)
 
 # For Developers
