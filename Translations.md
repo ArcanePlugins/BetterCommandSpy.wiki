@@ -13,7 +13,7 @@
 ***
 
 # Official Translations
-None. :(
+None. I am looking to make Spanish and German translations in the future. 
 
 # Unofficial Translations
-None. :(
+None. If you've translated BCS, please inform lokka30 and it can be added here. ;)
