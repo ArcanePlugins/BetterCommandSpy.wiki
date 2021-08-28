@@ -12,9 +12,9 @@
 
 <table>
     <tr>
-        <th width="43%">Permission</th>
+        <th width="40%">Permission</th>
         <th>Default Ownership</th>
-        <th width="43%">Description</th>
+        <th width="40%">Description</th>
     </tr>
     <tr>
         <td>bettercommandspy.*</td>
