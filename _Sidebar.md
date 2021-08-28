@@ -7,6 +7,7 @@
 * [Compatibility](https://github.com/lokka30/BetterCommandSpy/wiki/Compatibility)
 * [Installation](https://github.com/lokka30/BetterCommandSpy/wiki/Installation)
 * [Frequently Asked Questions (FAQ)](https://github.com/lokka30/BetterCommandSpy/wiki/Frequently-Asked-Questions)
+* [Config Translations](https://github.com/lokka30/BetterCommandSpy/wiki/Translations)
 
 # For Developers
 * [Compiling SleepFixer](https://github.com/lokka30/BetterCommandSpy/wiki/Compiling)
