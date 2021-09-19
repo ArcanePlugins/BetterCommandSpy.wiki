@@ -15,7 +15,7 @@
 # How to use this page
 Click on a question to view the answer.
 
-***
+# Q/A Section
 
 <details>
 	<summary><b>What MC versions are supported?</b></summary>
@@ -24,6 +24,4 @@ Click on a question to view the answer.
 	</p>
 </details>
 
-***
-
-More answers will appear here as more questions come through. 😉 
+(More answers will appear here as more questions come through. 😉)
