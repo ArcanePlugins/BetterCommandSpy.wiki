@@ -12,4 +12,18 @@
 
 ***
 
-There are no frequently asked questions. I'll add them here as I receive them :)
+# How to use this page
+Click on a question to view the answer.
+
+***
+
+<details>
+	<summary><b>What MC versions are supported?</b></summary>
+	<p>
+	Please see the <a href="https://github.com/lokka30/BetterCommandSpy/wiki/Compatibility">Compatibility page</a>.
+	</p>
+</details>
+
+***
+
+More answers will appear here as more questions come through. 😉 
