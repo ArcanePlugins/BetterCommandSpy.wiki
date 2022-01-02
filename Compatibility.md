@@ -85,6 +85,12 @@ Please [PM lokka30 on SpigotMC.org](https://www.spigotmc.org/conversations/add?t
         <td></td>
     </tr>
     <tr>
+        <td><a href="https://airplane.gg">Airplane</a></td>
+        <td>🟢 Yes</td>
+        <td>🟢 Yes</td>
+        <td></td>
+    </tr>
+    <tr>
         <td><a href="https://purpur.pl3x.net/">Purpur</a></td>
         <td>🟢 Yes</td>
         <td>🟢 Yes</td>
