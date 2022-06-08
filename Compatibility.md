@@ -24,11 +24,11 @@
         <th>Other Info</th>
     </tr>
     <tr>
-        <td>MC 1.18</td>
+        <td>MC 1.18, 1.19</td>
         <td>🟢 Yes</td>
         <td>🟢 Yes</td>
         <td>Java 17</td>
-        <td>Recommended MC version</td>
+        <td>N/A</td>
     </tr>
     <tr>
         <td>MC 1.17</td>
