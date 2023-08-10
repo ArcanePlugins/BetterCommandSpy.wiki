@@ -24,7 +24,7 @@
         <th>Other Info</th>
     </tr>
     <tr>
-        <td>MC 1.18, 1.19</td>
+        <td>MC 1.18 and newer</td>
         <td>🟢 Yes</td>
         <td>🟢 Yes</td>
         <td>Java 17</td>
