@@ -5,7 +5,7 @@
         <th width="50%">Completion</th>
     </tr>
     <tr>
-        <th>BetterCommandSpy v2.0.0</th>
+        <th>BetterCommandSpy v2.1.0</th>
         <th>🟢 100%</th>
     </tr>
 </table>
@@ -16,7 +16,7 @@
 * [lokka30](https://github.com/lokka30): author and developer
 
 # Contributors
-* None as of current. :(
+* [yL3oft](https://github.com/yL3oft): Folia support
 
 # Utilised Projects
 <table>
