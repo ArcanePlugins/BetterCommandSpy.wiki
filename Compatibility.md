@@ -24,23 +24,30 @@
         <th>Other Info</th>
     </tr>
     <tr>
-        <td>MC 1.18 and newer</td>
+        <td>MC 1.21</td>
         <td>🟢 Yes</td>
         <td>🟢 Yes</td>
         <td>Java 17</td>
         <td>N/A</td>
     </tr>
     <tr>
+        <td>MC 1.18, 1.19, 1.20</td>
+        <td>🟢 Yes</td>
+        <td>🟡 Limited</td>
+        <td>Java 17</td>
+        <td>N/A</td>
+    </tr>
+    <tr>
         <td>MC 1.17</td>
         <td>🟢 Yes</td>
-        <td>🟢 Yes</td>
+        <td>🟡 Limited</td>
         <td>Java 16</td>
         <td>N/A</td>
     </tr>
     <tr>
         <td>MC 1.7 to 1.16</td>
         <td>🟢 Yes</td>
-        <td>🟢 Yes</td>
+        <td>🟡 Limited</td>
         <td>Java 8</td>
         <td>N/A</td>
     </tr>
@@ -49,7 +56,7 @@
         <td>⚫ Untested</td>
         <td>🔴 No</td>
         <td>Java 8</td>
-        <td>Use with caution. Zero support will be provided.</td>
+        <td>Use with caution. No support will be provided.</td>
     </tr>
 </table>
 
@@ -73,34 +80,16 @@ Please [PM lokka30 on SpigotMC.org](https://www.spigotmc.org/conversations/add?t
         <td>Recommended server software</td>
     </tr>
     <tr>
+        <td><a href="https://papermc.io/">Folia</a></td>
+        <td>🟢 Yes</td>
+        <td>🟢 Yes</td>
+        <td></td>
+    </tr>
+    <tr>
         <td><a href="https://www.spigotmc.org/wiki/spigot-installation/">SpigotMC</a></td>
         <td>🟢 Yes</td>
         <td>🟢 Yes</td>
         <td></td>
-    </tr>
-    <tr>
-        <td><a href="https://github.com/Tuinity/Tuinity">Tuinity</a></td>
-        <td>🟢 Yes</td>
-        <td>🟢 Yes</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="https://airplane.gg">Airplane</a></td>
-        <td>🟢 Yes</td>
-        <td>🟢 Yes</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="https://purpur.pl3x.net/">Purpur</a></td>
-        <td>🟢 Yes</td>
-        <td>🟢 Yes</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="https://www.spigotmc.org/wiki/spigot-installation/">CraftBukkit</a></td>
-        <td>🟢 Yes</td>
-        <td>🟢 Yes</td>
-        <td>Does not support Hex color codes. Switch to Paper.</td>
     </tr>
 </table>
 
