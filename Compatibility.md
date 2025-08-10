@@ -5,7 +5,7 @@
         <th width="50%">Completion</th>
     </tr>
     <tr>
-        <th>BetterCommandSpy v2.0.0</th>
+        <th>BetterCommandSpy v2.1.0</th>
         <th>🟢 100%</th>
     </tr>
 </table>
